@@ -1,15 +1,15 @@
 {
   "user": "Duniinjja",
-  "generated_at": "2026-12-08T18:39:09+00:00",
+  "generated_at": "2026-12-09T21:13:02+00:00",
   "range": {
     "from": "2025-12-07",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
   },
   "stats": {
-    "total": 9126,
-    "active_days": 305,
+    "total": 9154,
+    "active_days": 306,
     "busiest_weekday": "segunda",
-    "current_streak": 54,
+    "current_streak": 55,
     "longest_streak": 77,
     "best_day": {
       "date": "2026-02-05",
@@ -30,7 +30,7 @@
     "2026-09": 668,
     "2026-10": 923,
     "2026-11": 1152,
-    "2026-12": 234
+    "2026-12": 262
   },
   "days": [
     {
@@ -1866,7 +1866,12 @@
     {
       "date": "2026-12-08",
       "level": 1,
-      "count": 3
+      "count": 20
+    },
+    {
+      "date": "2026-12-09",
+      "level": 1,
+      "count": 11
     }
   ]
 }
